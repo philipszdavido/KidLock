@@ -23,15 +23,15 @@ The app is designed for supervised use at home. It is not a substitute for paren
 
 ### Settings
 
-![KidLock settings window](assets/screenshots/settings.svg)
+![KidLock settings window](assets/screenshots/settings.png)
 
 ### Built-in guide
 
-![KidLock guide window](assets/screenshots/guide.svg)
+![KidLock guide window](assets/screenshots/guide.png)
 
 ### Menu-bar controls
 
-![KidLock menu-bar controls](assets/screenshots/menu-bar.svg)
+![KidLock menu-bar controls](assets/screenshots/menu-bar.png)
 
 ## Requirements
 
